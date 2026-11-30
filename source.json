@@ -4,8 +4,13 @@
   "version": "v3.0.3",
   "commit_sha": "8e9e4719a13e22c076619103c623cc7270bc4217",
   "url": "https://github.com/BrianPugh/install-micropython",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/BrianPugh/install-micropython/v3.0.3/sha256-1737669543e114eb4df0ecc3386f573fb4599339d6961cd0c2d6ea722d239495.tar.gz",
+    "sha256": "1737669543e114eb4df0ecc3386f573fb4599339d6961cd0c2d6ea722d239495",
+    "size_bytes": 656345
+  }
 }
